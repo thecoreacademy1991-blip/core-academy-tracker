@@ -107,3 +107,11 @@ body:has(.tabs){padding-left:216px}
 }main,.plain{max-width:980px}.hero>*,.rep{max-width:860px}main.login{max-width:420px}.foot{padding-inline:max(16px,calc(50vw - 474px))}.foot button{flex:0 1 300px}.chs{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
 .adds{margin-bottom:12px}@media screen and (min-width:960px){.trend{max-width:560px}}
 .prob{margin-bottom:9px}.prob b{font-size:15.5px}.prob p{margin:4px 0 0}.ver{margin-top:28px}
+
+.two{display:flex;gap:0;margin:0 0 14px;border:1.5px solid var(--navy);border-radius:6px;overflow:hidden}.two button{flex:1;border:0;border-radius:0;min-height:44px;padding:6px 4px;font-size:15px;font-weight:400}.two button+button{border-left:1.5px solid var(--navy)}.two [aria-pressed=true]{background:var(--navy);color:#fff;font-weight:700}
+.badges{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.badges li{display:flex;gap:10px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:6px;padding:9px 10px}.badges i{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:700 16px/1 Plex,system-ui;font-style:normal;background:#DCE6F3;color:var(--navy)}.badges b{display:block;font-size:14.5px;line-height:1.25}.badges small{color:var(--mut);font-size:13px}
+.badges .b-imp{border-color:var(--gold)}.badges .b-imp i,.badges .b-top i{background:#F0CE5B;color:#3F3206}.badges .b-best i{background:#CDEBDA;color:#0F5A34}
+.mrec th,.mrec td{padding:9px 8px}.mrec th:nth-child(2),.mrec td:has(small){text-align:right}.mrec th:first-child,.mrec td:first-child{text-align:left}.mrec .bad{color:var(--no)}.cap{margin-top:8px;font-size:13.5px}
+.ranks b small{display:block;font-weight:400;font-size:13.5px}.gain,.ranks em.gain{color:var(--ok)}
+.att em{font-style:normal;font-weight:400;font-size:15px;color:var(--ink);padding-left:10px;border-left:3px solid var(--no);margin-top:4px}
+.mrec th,.mrec td{padding:9px 6px}.mrec{font-size:14.5px}.mrec th{font-size:13px}.mine+.ranks{margin-top:10px}.imptab th,.imptab td{padding-inline:7px}
