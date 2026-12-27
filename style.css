@@ -106,3 +106,4 @@ body:has(.tabs){padding-left:216px}
 .tabs button{flex:none;display:flex;align-items:center;gap:12px;min-height:50px;padding:8px 14px;border-radius:6px;font-size:16px}.tabs [aria-current]{box-shadow:none;background:#E6EDF7}
 }main,.plain{max-width:980px}.hero>*,.rep{max-width:860px}main.login{max-width:420px}.foot{padding-inline:max(16px,calc(50vw - 474px))}.foot button{flex:0 1 300px}.chs{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
 .adds{margin-bottom:12px}@media screen and (min-width:960px){.trend{max-width:560px}}
+.prob{margin-bottom:9px}.prob b{font-size:15.5px}.prob p{margin:4px 0 0}.ver{margin-top:28px}
