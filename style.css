@@ -183,7 +183,7 @@ input:not([type=checkbox]),select,textarea{background:#101A32;border-color:#4254
 .pt,.tally .p b,.omr .q-part em{color:#FFCB6B}.tally .g{background:#12372B}.tally .r{background:#3E1E26}
 .omr i,.omrk i{border-color:#5B6D98;color:#A9B6D0}.omr i.g,.omrk i.g{color:#06281A}.omr i.r,.omrk i.r{color:#3A0805}.omr .q-no{border-color:#7D3C45;background:#2B1C2E}.omr .q-part{border-color:#7A5E22;background:#2B2616}
 .mis.q-blank{border-left-color:#6A7CA6}
-::placeholder{color:#93A2C2;opacity:1}#toast{background:#EDF2FB;color:#17263D}#ask.on{background:#050A18CC}#ask>div{background:#1B2848;border:1px solid #3A4C76}
+.item.row b{color:var(--ink)}::placeholder{color:#93A2C2;opacity:1}#toast{background:#EDF2FB;color:#17263D}#ask.on{background:#050A18CC}#ask>div{background:#1B2848;border:1px solid #3A4C76}
 .biglogo{background:#fff;border-radius:12px;padding:14px 18px}
 .seg [data-v=Physical][aria-pressed]{background:#62AEFF;border-color:#62AEFF}.seg [data-v=Organic][aria-pressed]{background:#45D391;border-color:#45D391}.seg [data-v=Inorganic][aria-pressed]{background:#F58AC8;border-color:#F58AC8}
 .tl .nums span:nth-child(1) b{color:#FF9166}.tl .nums span:nth-child(2) b{color:#F2C94C}.tl .nums span:nth-child(3) b{color:#62AEFF}.tally div:not([class]){background:#1C2947}
