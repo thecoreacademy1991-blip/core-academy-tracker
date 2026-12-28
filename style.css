@@ -150,7 +150,7 @@ body:has(.tabs){padding-left:216px}
 .wide+.mut,.wide+.f{margin-top:9px}
 
 /* home */
-.next{display:flex;gap:14px;align-items:center;background:#FBF3D9;border:1.5px solid var(--gold);border-radius:8px;padding:13px 14px;margin-bottom:12px;color:#3F3206}.next em{flex:none;font:600 15px/1.2 Lexend;font-style:normal;background:#F0CE5B;border-radius:6px;padding:9px 10px;max-width:92px;text-align:center}.next small,.one small{display:block;font-size:13px}.next b{display:block;font-size:17px;line-height:1.3}.next span{font-size:14.5px}.next p{margin:6px 0 0;font-size:14px}.then{margin:-4px 0 12px;font-size:14px}
+.one small{display:block;font-size:13px}
 .home .link{display:block;padding:8px 0;min-height:44px;font-size:15px}.one{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:6px;padding:12px 14px;margin:6px 0 12px}.one small{color:var(--mut)}.one b{font-size:17px}.one p{margin:3px 0 0;font-size:15px}
 .home .allc{margin:0}.home .chrow .car{align-self:center}.cbox{margin:6px 0 18px}.cbox h2{margin-bottom:8px}.tabs:has(:nth-child(5)) button{font-size:11.5px}
 
@@ -166,7 +166,6 @@ button{color:var(--ink)}button:active{background:#22315A}.pri{color:var(--on)}.p
 .bar{background:#121B34;border-bottom:3px solid var(--a)}.bar button{color:#fff}
 .hero{background:linear-gradient(120deg,#1C3270,#4A2F86)}
 .core,.mine{background:linear-gradient(130deg,#22479B,#6B3AA6)}.rk{border-top-color:#7D88CC}.score.big{background:linear-gradient(130deg,#7E2F46,#A84A34)}.score.big b{color:#FFE08A}
-.next{background:linear-gradient(130deg,#F6D05B,#FBA94C);border:0;color:#2A1D02}.next em{background:#2A1D02;color:#F9D566}
 .one{background:#0F3A44;border:1px solid #1F6673}.one small{color:#9FDCE5}.one b{color:#7FE6F2}.allc{background:#123A2F;border-color:#24705A;--c:#45D391;--rail:#24564A;--card:#123A2F}.allc small{color:#A9DCC8}
 input:not([type=checkbox]),select,textarea{background:#101A32;border-color:#42547C}select option{background:#17223E}
 .s-Physical{--c:#62AEFF}.s-Organic{--c:#45D391}.s-Inorganic{--c:#F58AC8}.stats .s-Physical u{background:#62AEFF}.stats .s-Organic u{background:#45D391}.stats .s-Inorganic u{background:#F58AC8}.chrow{--c:#45D391}.chrow.s-Physical{--c:#62AEFF}.chrow.s-Inorganic{--c:#F58AC8}
@@ -197,3 +196,7 @@ input:not([type=checkbox]),select,textarea{background:#101A32;border-color:#4254
 .slips{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin-top:16px;border:1px dashed #8D9BB0;border-width:1px 0 0 1px}.slips>div{display:grid;gap:2px;padding:12px 14px;border:1px dashed #8D9BB0;border-width:0 1px 1px 0;break-inside:avoid}.slips small{color:var(--mut);font-size:12px}.slips b{font-size:16px}.slips strong{font-size:17px}
 @media print{.slipm{padding:0!important;max-width:none!important}.slips{grid-template-columns:repeat(3,1fr);margin:0}}
 .rk>div:only-child{grid-column:1/-1}
+
+.alert{background:linear-gradient(135deg,#7D0F22,#C11F35);border:1.5px solid #FF6B7C;border-radius:10px;padding:14px;margin-bottom:14px;color:#fff}.alert h2{display:flex;align-items:center;gap:9px;margin:0 0 10px;color:#fff;font-size:19px}.alert h2 i{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;color:#B3152B;font:600 18px/26px Lexend;text-align:center}
+.alert ol,.alert ul{list-style:none;margin:0;padding:0}.alert ol>li{padding:11px 0 0;border-top:1px solid #FF9AA5}.alert ol>li+li{margin-top:12px}.alert em{float:right;margin:0 0 4px 10px;background:#fff;color:#A01126;border-radius:6px;padding:4px 9px;font:600 14px/1.3 Lexend}.alert b{display:block;font-size:17.5px;line-height:1.3}.alert span{display:block;margin-top:3px;font-size:15px}.alert div{clear:both;margin-top:8px}.alert small{display:block;font-size:13px}.alert ul li{position:relative;padding:2px 0 2px 15px;font-size:15px}.alert ul li:before{content:"";position:absolute;left:2px;top:11px;width:5px;height:5px;border-radius:50%;background:#fff}
+.noexam{display:flex;flex-wrap:wrap;gap:2px 10px;border:1px solid #7A3340;border-radius:8px;padding:10px 13px;margin-bottom:12px;font-size:14.5px}.noexam b{color:#FF8F9B}
